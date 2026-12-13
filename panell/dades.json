@@ -1,19 +1,19 @@
 {
-  "actualitzat": "2026-12-12T22:18:09.744Z",
+  "actualitzat": "2026-12-13T10:00:00.635Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
       "usuari": "btorrelles",
       "url": "https://github.com/btorrelles/GestioHotels-Exercici",
-      "push": "2026-12-12T14:57:25Z",
+      "push": "2026-12-13T07:56:21Z",
       "commit": {
-        "data": "2026-12-12T14:24:22Z",
+        "data": "2026-12-13T07:56:08Z",
         "missatge": "Implementa la gestió de reserves"
       },
       "estat": "fallen",
       "execucio": {
-        "url": "https://github.com/btorrelles/GestioHotels-Exercici/actions/runs/49015895960",
-        "data": "2026-12-12T19:25:08Z",
+        "url": "https://github.com/btorrelles/GestioHotels-Exercici/actions/runs/49084514238",
+        "data": "2026-12-13T07:58:38Z",
         "conclisio": "failure"
       }
     },
