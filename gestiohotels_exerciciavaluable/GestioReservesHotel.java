@@ -328,7 +328,7 @@ public class GestioReservesHotel {
 
         if (reserves.containsKey(codi)) {
             ArrayList<String> dadesReserva = reserves.get(codi);
-            System.out.println("===== Resum reserva =====");
+            System.out.println("===== Resum reserva " + codi + " =====");
             System.out.println("Tipus d'habitació: " + dadesReserva.get(0));// El tipus sempre sera el primer element
             System.out.println("Serveis contractats: ");
             for (int i = 1; i < dadesReserva.size() - 2; i++) {// El primer element és el nom, els dos ultims els preus.
@@ -341,7 +341,7 @@ public class GestioReservesHotel {
             System.out.printf("Preu abans d'impostos: %.2f€%n", preuBrut);
             System.out.printf("Preu total: %.2f€%n", preuNet);
         } else {
-            System.out.println("No trobat");
+            System.out.println("Codi no trobat");
         }
     }
 
@@ -369,7 +369,7 @@ public class GestioReservesHotel {
             reserves.remove(codi);
 
         } else {
-            System.out.println("No trobat");
+            System.out.println("Codi no trobat");
         }
     }
 
