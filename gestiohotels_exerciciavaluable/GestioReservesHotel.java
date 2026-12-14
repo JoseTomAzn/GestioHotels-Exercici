@@ -140,7 +140,7 @@ public class GestioReservesHotel {
                 break;
 
             case 3:
-                // consultarDisponibilitat();
+                consultarDisponibilitat();
                 break;
 
             case 4:
@@ -208,8 +208,8 @@ public class GestioReservesHotel {
                                              // seleccionar servei li passarà stings de text a la llista segons el
                                              // servei afegit
 
-            System.out.println("Reserva realitzada exitosament");
-            System.out.println("El seu codi de reserva és: " + codi);
+            System.out.println("Reserva creada");
+            System.out.println("Codi: " + codi);
         }
     }
 
@@ -283,7 +283,7 @@ public class GestioReservesHotel {
                 } else {
                     gimnas = true;
                     totalBrut += preusServeis[1];
-                    dadesReserva.add("Gimnas");
+                    dadesReserva.add("Gimnàs");
                 }
                 break;
 
@@ -311,7 +311,7 @@ public class GestioReservesHotel {
 
                 break;
             default:
-                System.out.println("Opció no vàlida.");
+                System.out.println("Opció no vàlida");
         }
     }
 
@@ -339,7 +339,7 @@ public class GestioReservesHotel {
             System.out.println("Preu abans d'impostos: " + preuBrut + "€");
             System.out.println("Total: " + preuNet + "€");
         } else {
-            System.out.println("El codi no es correspan a cap reserva.");
+            System.out.println("No trobat");
         }
     }
 
@@ -367,7 +367,7 @@ public class GestioReservesHotel {
             System.out.println("Reserva alliberada correctament.");
 
         } else {
-            System.out.println("El codi no es correspon a cap reserva.");
+            System.out.println("No trobat");
         }
     }
 
@@ -411,6 +411,22 @@ public class GestioReservesHotel {
             if (comptador == 0) {
                 System.out.println("No hi ha reserves d'aquest tipus.");
             }
+        }
+    }
+
+    public static void consultarDisponibilitat() {
+
+        String[] tipusHabitacions = { "Estàndard", "Suite", "Deluxe" };
+
+        for (int i = 0; i < habitacionsLliures.length; i++) {
+
+            int ocupades = habitacionsTotals[i] - habitacionsLliures[i];
+
+            System.out.println("===== " + tipusHabitacions[i] + " =====");
+            System.out.println("Habitacions totals: " + habitacionsTotals[i]);
+            System.out.println("Habitacions lliures: " + habitacionsLliures[i]);
+            System.out.println("Habitacions reservades: " + ocupades);
+            System.out.println("----------------------");
         }
     }
 
