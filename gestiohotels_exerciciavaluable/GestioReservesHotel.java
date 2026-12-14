@@ -210,6 +210,8 @@ public class GestioReservesHotel {
 
             System.out.println("Reserva creada");
             System.out.println("Codi de reserva: " + codi);
+            System.out.printf("Preu sense impostos: %.2f€%n", totalBrut);
+            System.out.printf("Preu total: %.2f€%n", totalNet);
         }
     }
 
@@ -257,10 +259,10 @@ public class GestioReservesHotel {
     public static void reservaServei() {
 
         System.out.println("===== Serveis =====");
-        System.out.println("1. Esmorzar %.2f€%n" + preusServeis[0]);
-        System.out.println("2. Gimnàs %.2f€%n" + preusServeis[1]);
-        System.out.println("3. Spa %.2f€%n" + preusServeis[2]);
-        System.out.println("4. Piscina %.2f€%n" + preusServeis[3]);
+        System.out.printf("1. Esmorzar %.2f€%n", preusServeis[0]);
+        System.out.printf("2. Gimnàs %.2f€%n", preusServeis[1]);
+        System.out.printf("3. Spa %.2f€%n", preusServeis[2]);
+        System.out.printf("4. Piscina %.2f€%n", preusServeis[3]);
         System.out.println("0. Sortir");
 
     }
@@ -337,7 +339,7 @@ public class GestioReservesHotel {
             double preuNet = Double.parseDouble(dadesReserva.get(dadesReserva.size() - 1));
 
             System.out.printf("Preu abans d'impostos: %.2f€%n", preuBrut);
-            System.out.printf("Total: %.2f€%n", +preuNet);
+            System.out.printf("Preu total: %.2f€%n", preuNet);
         } else {
             System.out.println("No trobat");
         }
