@@ -174,10 +174,10 @@ public class GestioReservesHotel {
 
         System.out.println("===== Reserva d'habitació =====");
         System.out
-                .println(
-                        "1. Estàndard. " + "(" + habitacionsLliures[0] + " disponibles): " + preusHabitacions[0] + "€");
-        System.out.println("2. Suite " + "(" + habitacionsLliures[1] + " disponibles): " + preusHabitacions[1] + "€");
-        System.out.println("3. Deluxe " + "(" + habitacionsLliures[2] + " disponibles): " + preusHabitacions[2] + "€");
+                .printf(
+                        "1. Estàndard. " + "(" + habitacionsLliures[0] + " disponibles): %.2f€%n", preusHabitacions[0]);
+        System.out.printf("2. Suite " + "(" + habitacionsLliures[1] + " disponibles): %.2f€%n", preusHabitacions[1]);
+        System.out.printf("3. Deluxe " + "(" + habitacionsLliures[2] + " disponibles): %.2f€%n", preusHabitacions[2]);
         System.out.println("0. Sortir");
 
         String tipusHabitacio = seleccionarHabitacio(sc.nextInt());
@@ -209,7 +209,7 @@ public class GestioReservesHotel {
                                              // servei afegit
 
             System.out.println("Reserva creada");
-            System.out.println("Codi: " + codi);
+            System.out.println("Codi de reserva: " + codi);
         }
     }
 
@@ -219,7 +219,7 @@ public class GestioReservesHotel {
                 if (habitacionsLliures[0] > 0) {
                     habitacionsLliures[0]--;
                     totalBrut += preusHabitacions[0];
-                    return "Estandard";
+                    return "Estàndard";
                 } else {
                     System.out.println("No queden habitacions disponibles");
                     return "";
@@ -257,10 +257,10 @@ public class GestioReservesHotel {
     public static void reservaServei() {
 
         System.out.println("===== Serveis =====");
-        System.out.println("1. Esmorzar " + preusServeis[0] + "€");
-        System.out.println("2. Gimnàs " + preusServeis[1] + "€");
-        System.out.println("3. Spa " + preusServeis[2] + "€");
-        System.out.println("4. Piscina " + preusServeis[3] + "€");
+        System.out.println("1. Esmorzar %.2f€%n" + preusServeis[0]);
+        System.out.println("2. Gimnàs %.2f€%n" + preusServeis[1]);
+        System.out.println("3. Spa %.2f€%n" + preusServeis[2]);
+        System.out.println("4. Piscina %.2f€%n" + preusServeis[3]);
         System.out.println("0. Sortir");
 
     }
@@ -336,8 +336,8 @@ public class GestioReservesHotel {
             double preuBrut = Double.parseDouble(dadesReserva.get(dadesReserva.size() - 2));
             double preuNet = Double.parseDouble(dadesReserva.get(dadesReserva.size() - 1));
 
-            System.out.println("Preu abans d'impostos: " + preuBrut + "€");
-            System.out.println("Total: " + preuNet + "€");
+            System.out.printf("Preu abans d'impostos: %.2f€%n", preuBrut);
+            System.out.printf("Total: %.2f€%n", +preuNet);
         } else {
             System.out.println("No trobat");
         }
@@ -362,9 +362,9 @@ public class GestioReservesHotel {
                     habitacionsLliures[2]++;
                     break;
             }
-            reserves.remove(codi);
 
-            System.out.println("Reserva alliberada correctament.");
+            System.out.println("Reserva amb codi " + codi + " alliberada correctament.");
+            reserves.remove(codi);
 
         } else {
             System.out.println("No trobat");
@@ -408,9 +408,9 @@ public class GestioReservesHotel {
                 System.out.println("----------------------");
             }
 
-            if (comptador == 0) {
-                System.out.println("No hi ha reserves d'aquest tipus.");
-            }
+        }
+        if (comptador == 0) {
+            System.out.println("No hi ha reserves d'aquest tipus.");
         }
     }
 
