@@ -388,12 +388,15 @@ public class GestioReservesHotel {
         }
 
         String tipus = tipusHabitacions[op - 1];
-
+        int comptador = 0;
         for (Integer codi : reserves.keySet()) {
 
             ArrayList<String> dadesReserva = reserves.get(codi);
 
             if (dadesReserva.get(0).equals(tipus)) {
+
+                comptador++;
+
                 System.out.println("Codi: " + codi);
                 System.out.println("Habitació: " + dadesReserva.get(0));
                 System.out.println("Serveis contractats: ");
@@ -403,6 +406,10 @@ public class GestioReservesHotel {
                     System.out.println("- " + dadesReserva.get(i));
                 }
                 System.out.println("----------------------");
+            }
+
+            if (comptador == 0) {
+                System.out.println("No hi ha reserves d'aquest tipus.");
             }
         }
     }
