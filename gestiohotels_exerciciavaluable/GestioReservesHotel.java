@@ -426,9 +426,9 @@ public class GestioReservesHotel {
             int ocupades = habitacionsTotals[i] - habitacionsLliures[i];
 
             System.out.println("===== " + tipusHabitacions[i] + " =====");
-            System.out.println("Habitacions" + tipusHabitacions[i] + "totals: " + habitacionsTotals[i]);
-            System.out.println("Habitacions" + tipusHabitacions[i] + "lliures: " + habitacionsLliures[i]);
-            System.out.println("Habitacions" + tipusHabitacions[i] + "reservades: " + ocupades);
+            System.out.println("Habitacions " + tipusHabitacions[i] + " totals: " + habitacionsTotals[i]);
+            System.out.println("Habitacions " + tipusHabitacions[i] + " lliures: " + habitacionsLliures[i]);
+            System.out.println("Habitacions " + tipusHabitacions[i] + " reservades: " + ocupades);
             System.out.println("----------------------");
         }
     }
