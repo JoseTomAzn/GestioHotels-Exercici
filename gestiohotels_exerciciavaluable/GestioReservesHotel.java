@@ -329,6 +329,7 @@ public class GestioReservesHotel {
         if (reserves.containsKey(codi)) {
             ArrayList<String> dadesReserva = reserves.get(codi);
             System.out.println("===== Resum reserva " + codi + " =====");
+            System.out.println("Codi de reserva: " + codi);
             System.out.println("Tipus d'habitació: " + dadesReserva.get(0));// El tipus sempre sera el primer element
             System.out.println("Serveis contractats: ");
             for (int i = 1; i < dadesReserva.size() - 2; i++) {// El primer element és el nom, els dos ultims els preus.
@@ -399,7 +400,7 @@ public class GestioReservesHotel {
 
                 comptador++;
 
-                System.out.println("Codi: " + codi);
+                System.out.println("Codi de reserva: " + codi);
                 System.out.println("Habitació: " + dadesReserva.get(0));
                 System.out.println("Serveis contractats: ");
                 for (int i = 1; i < dadesReserva.size() - 2; i++) {// El primer element és el nom, els dos ultims els
@@ -425,9 +426,9 @@ public class GestioReservesHotel {
             int ocupades = habitacionsTotals[i] - habitacionsLliures[i];
 
             System.out.println("===== " + tipusHabitacions[i] + " =====");
-            System.out.println("Habitacions totals: " + habitacionsTotals[i]);
-            System.out.println("Habitacions lliures: " + habitacionsLliures[i]);
-            System.out.println("Habitacions reservades: " + ocupades);
+            System.out.println("Habitacions" + tipusHabitacions[i] + "totals: " + habitacionsTotals[i]);
+            System.out.println("Habitacions" + tipusHabitacions[i] + "lliures: " + habitacionsLliures[i]);
+            System.out.println("Habitacions" + tipusHabitacions[i] + "reservades: " + ocupades);
             System.out.println("----------------------");
         }
     }
